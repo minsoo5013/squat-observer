@@ -2241,8 +2241,8 @@ function renderRecommendations() {
   $('#recommend-eyebrow').textContent = steady ? '운동 후 선택사항' : '다음 세트 전 선택사항';
   $('#recommend-title').textContent = '관련 부위 스트레칭 콘텐츠';
   $('#recommend-disclaimer').textContent = steady
-    ? '운동을 마친 뒤 하체를 천천히 정리해 볼 수 있는 국민체력100 콘텐츠입니다.'
-    : '관찰된 변화와 관련된 부위를 가볍게 움직여 볼 수 있는 국민체력100 콘텐츠입니다.';
+    ? '운동을 마친 뒤 하체를 천천히 정리해 볼 수 있는 스트레칭 영상입니다.'
+    : '관찰된 변화와 관련된 부위를 가볍게 움직여 볼 수 있는 스트레칭 영상입니다.';
   const cards = [];
   const seen = state.shownMedia = new Set();
   const moreItems = [];
