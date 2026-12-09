@@ -27,4 +27,12 @@ This web service uses or loads the following third-party components and public d
    - Source: https://www.data.go.kr/data/15108846/openapi.do
    - Data snapshot used by this service: 2026-09-25
 
+5. AI-Hub 「피트니스 자세 이미지」 (development data; not included in this service)
+   - Provider: 과학기술정보통신부 · 한국지능정보사회진흥원(NIA), AI-Hub (https://aihub.or.kr)
+   - Use: 반복 구분과 저점 검출 기준 설계. 이 데이터는 NIA 사업의 결과물입니다.
+
+6. Cloudflare Web Analytics (visit statistics, no cookies)
+   - Provider: Cloudflare, Inc.
+   - https://www.cloudflare.com/web-analytics/
+
 Project-specific code, documentation, and figures are Copyright © 2026 이민수 (Minsoo Lee). All rights reserved. See LICENSE.
